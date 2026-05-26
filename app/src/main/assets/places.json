@@ -1,0 +1,70 @@
+[
+  {
+    "name": "Кофетерий",
+    "address": "ул. Трехсвятская, 49А",
+    "latitude": 56.861212,
+    "longitude": 35.912036,
+    "work_hours": "08:00 - 22:00",
+    "booking_time": "Недоступно",
+    "free_places": 0,
+    "menu": [
+      {
+        "item": "Капучино",
+        "image": "coffie",
+        "price": 150
+      },
+      {
+        "item": "Латте",
+        "image": "coffie",
+        "price": 170
+      }
+    ]
+  },
+  {
+    "name": "Пиццазавод",
+    "address": "ул. Трехсвятская, 14",
+    "latitude": 56.854443,
+    "longitude": 35.909507,
+    "work_hours": "08:00 - 22:00",
+    "booking_time": "15-20 мин",
+    "free_places": 3,
+    "menu": [
+      {
+        "item": "Пеперони",
+        "image": "pizzapeperoni",
+        "price": 250
+      },
+      {
+        "item": "Маргарита",
+        "image": "pizzamargarita",
+        "price": 270
+      }
+    ]
+  },
+  {
+    "name": "Ресторан 'Мертвая лошадь'",
+    "address": "бульв. Радищева, 9",
+    "latitude": 56.856491,
+    "longitude": 35.912148,
+    "work_hours": "08:00 - 22:00",
+    "booking_time": "1 - 2 часа",
+    "free_places": 0,
+    "menu": [
+      {
+        "item": "Шаурма",
+        "image": "shawarma",
+        "price": 450
+      },
+      {
+        "item": "Суп",
+        "image": "soup",
+        "price": 370
+      },
+      {
+        "item": "Суп дня",
+        "image": "soup",
+        "price": 370
+      }
+    ]
+  }
+]
